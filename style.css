@@ -1,0 +1,36 @@
+body {
+    background-color: white;
+}
+
+h1 {
+    color: red;
+}
+
+p {
+    color: black;
+}
+
+.imagem-link {
+    cursor: pointer;
+    transition: all 0.1s ease;
+    border: 3px solid transparent;
+    border-radius: 5px;
+}
+
+.imagem-link:hover {
+    border-color: red;
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.legenda {
+    text-align: center;
+    font-style: italic;
+    margin-top: 10px;
+    color: #667;
+}
+
+.container {
+    margin: 20px auto;
+    max-width: 800px;
+}

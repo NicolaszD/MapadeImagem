@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <title>Meu Primeiro Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 style="text-align: center;">Olá, mundo!</h1>
+        <p style="text-align: center;">Bem vindo ao meu primeiro WebSite!!! <code>(Feito em HTML)</code> Aproveite!</p>
+        
+        <div style="text-align: center;">
+            <em>Aqui você verá algumas imagens</em><br>
+            <i>Sobre coisas do São Paulo FC:</i>
+        </div>
+
+        <!-- Primeira imagem clicável -->
+        <div style="text-align: center; margin: 20px 0;">
+            <img src="https://s2-g1.glbimg.com/oZaf5ueGSRHY9_wF-dAizZSdp6I=/0x0:1920x1080/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/X/a/apFKx6TQy3HJWF561hDw/vista-aerea-estadio-morumbi.png" 
+                 width="450" 
+                 height="300" 
+                 alt="Estádio do SPFC"
+                 class="imagem-link"
+                 onclick="window.location.href='pagina_2.html'"
+                 title="Clique para ver mais sobre o São Paulo FC">
+            
+            <p class="legenda">Clique na imagem acima para ver mais sobre o SPFC</p>
+            
+            <p><strong>É o estádio do maior time do futebol brasileiro,</strong> <b>SPFC</b></p>
+        </div>
+
+        <!-- Conteúdo de formatação de texto -->
+        <div style="text-align: center;">
+            <mark>São Paulo Futebol Clube (SPFC) foi fundado em 1930.</mark><br>
+            <small>E se tornou o maior time paulista e brasileiro.</small><br>
+            <del>E maior do Mundo</del><br>
+            <ins>Conquistando 3 Mundiais</ins><br>
+            <sub>3 Libertadores</sub><br>
+            <sup>22 paulistas</sup><br>
+            <abbr title="Campeonato Brasileiro">6 brasileiros</abbr><br>
+            <bdo dir="rtl">9 milhões de torcedores</bdo><br>
+            <blockquote>Um dos maiores estádios do Brasil</blockquote>
+            <q>Dentre os grandes... és o primeiro</q>
+        </div>
+
+        <!-- Segunda imagem com mapa de áreas -->
+        <div style="text-align: center; margin-top: 30px;">
+            <p style="font-weight: bold;">Imagem com áreas clicáveis:</p>
+            <img src="https://s2-g1.glbimg.com/oZaf5ueGSRHY9_wF-dAizZSdp6I=/0x0:1920x1080/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/X/a/apFKx6TQy3HJWF561hDw/vista-aerea-estadio-morumbi.png"
+                 width="450" 
+                 height="300"
+                 alt="Essa é a imagem do estádio do SPFC" 
+                 usemap="#estadio_morumbis"
+                 style="border: 2px solid #ddd; border-radius: 5px;">
+
+            <map name="estadio_morumbis">
+                <!-- Área clicável 1 Campo -->
+                <area shape="rect" 
+                      coords="115,100,335,200" 
+                      href="https://www.saopaulofc.net/enciclopedia-morumbis/"
+                      target="_blank"
+                      alt="Clique para ir ao site do SPFC"
+                      title="Site oficial do São Paulo FC"
+                      style="cursor: pointer;">
+                
+                <!-- Área clicável 2 Estádio-->
+                <area shape="circle" 
+                      coords="225,170,160" 
+                      href="https://pt.wikipedia.org/wiki/Est%C3%A1dio_do_Morumbi" 
+                      target="_blank"
+                      alt="Clique para ver sobre o Morumbis"
+                      title="Estádio do Morumbi"
+                      style="cursor: pointer;">
+            </map>
+        </div>
+
+        <!-- Informações de contato -->
+        <div style="text-align: center; margin-top: 30px; padding: 20px; background-color: #f5f5f5; border-radius: 5px;">
+            <cite>Visite nossa página principal:</cite><br>
+            <address>
+                <a href="https://www.saopaulofc.net/tag/site-oficial/" target="_blank" style="color: red; text-decoration: none;">
+                    https://www.saopaulofc.net/tag/site-oficial/
+                </a>
+            </address>
+        </div>
+    </div>
+</body>
+</html>

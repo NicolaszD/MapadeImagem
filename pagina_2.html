@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>São Paulo</title>
+    <style>
+        body {
+            background-color: black;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+       
+        .imagem-full {
+            max-width: 100%;
+            max-height: 100vh;
+            cursor: pointer;
+        }
+       
+        /* Botão de voltar invisível mas funcional */
+        .area-voltar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100px;
+            height: 100vh;
+            cursor: pointer;
+            z-index: 10;
+        }
+       
+        /* Indicador visual para voltar */
+        .indicador-voltar {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            color: white;
+            font-size: 30px;
+            cursor: pointer;
+            z-index: 20;
+            background-color: rgba(0,0,0,0.5);
+            padding: 10px;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- Área clicável para voltar -->
+    <div class="area-voltar" onclick="window.location.href='main.html'"></div>
+   
+    <!-- Indicador visual -->
+    <div class="indicador-voltar" onclick="window.location.href='main.html'">←</div>
+   
+    <!-- Imagem principal que também pode ser clicada para voltar -->
+    <img src="https://www.arqtricolor.com/wp-content/uploads/2024/12/sao-paulo-fc-white-silk-logo-34klqtqwgpnl9bke.webp"
+         alt="São Paulo FC"
+         class="imagem-full"
+         onclick="window.location.href='main.html'">
+</body>
+</html>
